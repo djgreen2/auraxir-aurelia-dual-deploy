@@ -1,2 +1,6 @@
-# auraxir-aurelia-dual-deploy
-Public deploy clone of the dual-brain system (AURAXIR + Aurelia). Separate brains, same weights/runtimes, bake on start. Source: auraxir-highlevel-merged.
+# Dual-Brain Deploy Clone
+
+AURAXIR and Aurelia are separate brains.
+Both receive the same weights via the pull + distribute step on container start.
+
+Source of truth: private `auraxir-highlevel-merged` + Supabase `serana-weights`.
